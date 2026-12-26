@@ -1,0 +1,4 @@
+logs/
+.claude-plugin/types/
+.claude/
+node_modules/

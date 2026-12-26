@@ -1,0 +1,8 @@
+{
+  "name": "click-to-open-file",
+  "version": "0.1.0",
+  "description": "Turns full Windows file paths in Claude's replies into links that open in the file's default app.",
+  "author": { "name": "VARO Industries" },
+  "homepage": "https://github.com/VAROIndustries/ClickToOpenFile",
+  "license": "MIT"
+}

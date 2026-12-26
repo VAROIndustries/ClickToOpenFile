@@ -1,0 +1,12 @@
+{
+  "name": "varo-click-to-open-file",
+  "description": "Open the file paths Claude mentions, straight from the terminal.",
+  "owner": { "name": "VARO Industries" },
+  "plugins": [
+    {
+      "name": "click-to-open-file",
+      "source": "./",
+      "description": "Turns full Windows file paths in Claude's replies into links that open in the file's default app."
+    }
+  ]
+}

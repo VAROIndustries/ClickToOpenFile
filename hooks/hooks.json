@@ -1,0 +1,4 @@
+{
+  "description": "Links Windows file paths in Claude's replies",
+  "modules": ["./register.ts"]
+}
